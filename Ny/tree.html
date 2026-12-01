@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Tree</title>
+
+    <style>
+
+        body {
+            background-color: #102b40;
+            text-align: center;
+            color: white;
+            font-family: Arial;
+        }
+
+        /* Christmas Tree */
+
+        .tree {
+            position: relative;
+            width: 240px;
+            height: 300px;
+            margin: 50px auto 20px;
+
+            transition: transform 0.5s;
+        }
+
+        /* Transform and Transition */
+
+        .tree:hover {
+            transform: scale(1.1);
+        }
+
+        /* Star */
+
+        .star {
+            position: absolute;
+            top: 0;
+            left: 95px;
+            color: gold;
+            font-size: 50px;
+
+            animation: blink 1s infinite alternate;
+        }
+
+        /* Tree Triangles */
+
+        .triangle {
+            position: absolute;
+            width: 0;
+            height: 0;
+
+            border-left: 60px solid transparent;
+            border-right: 60px solid transparent;
+            border-bottom: 100px solid green;
+        }
+
+        .top {
+            top: 45px;
+            left: 60px;
+        }
+
+        .middle {
+            top: 95px;
+            left: 30px;
+
+            border-left-width: 90px;
+            border-right-width: 90px;
+            border-bottom-color: forestgreen;
+        }
+
+        .bottom {
+            top: 145px;
+            left: 0;
+
+            border-left-width: 120px;
+            border-right-width: 120px;
+            border-bottom-color: darkgreen;
+        }
+
+        /* Tree Trunk */
+
+        .trunk {
+            position: absolute;
+            top: 245px;
+            left: 100px;
+            width: 40px;
+            height: 55px;
+            background-color: brown;
+        }
+
+        /* Christmas Decorations */
+
+        .ball {
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+
+            animation: blink 1s infinite alternate;
+        }
+
+        .red {
+            background-color: red;
+            top: 100px;
+            left: 110px;
+        }
+
+        .yellow {
+            background-color: gold;
+            top: 160px;
+            left: 75px;
+        }
+
+        .blue {
+            background-color: deepskyblue;
+            top: 170px;
+            left: 150px;
+        }
+
+        .pink {
+            background-color: pink;
+            top: 215px;
+            left: 50px;
+        }
+
+        .orange {
+            background-color: orange;
+            top: 215px;
+            left: 170px;
+        }
+
+        /* Animation */
+
+        @keyframes blink {
+            from {
+                opacity: 0.3;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="tree">
+
+        <div class="star">★</div>
+
+        <div class="triangle bottom"></div>
+        <div class="triangle middle"></div>
+        <div class="triangle top"></div>
+
+        <div class="trunk"></div>
+
+        <div class="ball red"></div>
+        <div class="ball yellow"></div>
+        <div class="ball blue"></div>
+        <div class="ball pink"></div>
+        <div class="ball orange"></div>
+
+    </div>
+
+    <h1>Merry Christmas!</h1>
+
+</body>
+</html>
