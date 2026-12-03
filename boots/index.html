@@ -1,1 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Link the HTML file to the CSS file -->
+    <link rel="stylesheet" href="styles/s2.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>My ePortfolio</title>
+</head>
+
+<body>
+
+    <!-- 1. Navigation Bar -->
+
+    <nav class="navbar navbar-expand-md bg-primary-subtle border-bottom border-warning border-3 sticky-top"
+        data-bs-theme="dark">
+
+        <div class="container">
+
+            <a class="navbar-brand text-warning fw-bold" href="#home">
+                My Portfolio
+            </a>
+
+            <!-- Hamburger menu for small screens -->
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myMenu"
+                aria-controls="myMenu" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navigation links -->
+
+            <div class="collapse navbar-collapse" id="myMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- 2. Hero Section -->
+
+    <header id="home" class="bg-primary-subtle bg-gradient text-white text-center py-5" data-bs-theme="dark">
+
+        <div class="container py-5">
+
+            <p class="text-uppercase">
+                Welcome to my ePortfolio
+            </p>
+
+            <h1 class="display-3 fw-bold text-warning">
+                Hello, I'm Nadia!
+            </h1>
+
+            <h3 class="fw-light">
+                Educator | Engineer | Developer
+            </h3>
+
+            <p class="lead mt-3">
+                Connecting education, engineering and technology.
+            </p>
+
+            <a href="#projects" class="btn btn-warning btn-lg m-2">
+                Explore My Projects
+            </a>
+
+            <a href="#contact" class="btn btn-outline-warning btn-lg m-2">
+                Contact Me
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- 3. About Me Section -->
+
+    <section id="about" class="container py-5">
+
+        <div class="row align-items-center g-4">
+
+            <!-- First column: My photo -->
+
+            <div class="col-md-4 text-center">
+
+                <img src="https://placehold.co/400x400/cfe2ff/052c65?text=My+Photo"
+                    class="img-fluid rounded-4 shadow border border-warning border-3" alt="Profile photo">
+
+            </div>
+
+            <!-- Second column: About me -->
+
+            <div class="col-md-8">
+
+                <h2 class="fw-bold text-primary-emphasis mb-4">
+                    About Me
+                </h2>
+
+                <p class="lead">
+
+                    I am an educator with a background in electrical
+                    engineering and a special passion for programming,
+                    control systems and technology.
+
+                </p>
+
+                <p>
+
+                    I believe everything starts with mathematics,
+                    curiosity and the willingness to learn.
+
+                    This portfolio represents my journey, knowledge,
+                    skills and experience.
+
+                </p>
+
+                <a href="#skills" class="btn btn-warning">
+                    Explore My Skills
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. Skills Section -->
+
+    <section id="skills" class="bg-primary-subtle py-5">
+
+        <div class="container">
+
+            <h2 class="text-center fw-bold text-primary-emphasis">
+                My Skills
+            </h2>
+
+            <p class="text-center text-secondary mb-4">
+                Knowledge, creativity and continuous learning
+            </p>
+
+            <div class="row g-4">
+
+                <!-- Skill 1 -->
+
+                <div class="col-12 col-sm-6 col-md-4">
+
+                    <div class="bg-white border border-primary-subtle rounded-3 shadow-sm p-4 text-center h-100">
+
+                        <h4 class="text-primary-emphasis">
+                            HTML &amp; CSS
+                        </h4>
+
+                        <p class="text-secondary">
+                            Website Design
+                        </p>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Web Development
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill 2 -->
+
+                <div class="col-12 col-sm-6 col-md-4">
+
+                    <div class="bg-white border border-primary-subtle rounded-3 shadow-sm p-4 text-center h-100">
+
+                        <h4 class="text-primary-emphasis">
+                            Bootstrap
+                        </h4>
+
+                        <p class="text-secondary">
+                            Responsive Websites
+                        </p>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Framework
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill 3 -->
+
+                <div class="col-12 col-sm-6 col-md-4">
+
+                    <div class="bg-white border border-primary-subtle rounded-3 shadow-sm p-4 text-center h-100">
+
+                        <h4 class="text-primary-emphasis">
+                            JavaScript
+                        </h4>
+
+                        <p class="text-secondary">
+                            Interactive Websites
+                        </p>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Programming
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill 4 -->
+
+                <div class="col-12 col-sm-6 col-md-4">
+
+                    <div class="bg-white border border-primary-subtle rounded-3 shadow-sm p-4 text-center h-100">
+
+                        <h4 class="text-primary-emphasis">
+                            Java
+                        </h4>
+
+                        <p class="text-secondary">
+                            Application Development
+                        </p>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Programming
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill 5 -->
+
+                <div class="col-12 col-sm-6 col-md-4">
+
+                    <div class="bg-white border border-primary-subtle rounded-3 shadow-sm p-4 text-center h-100">
+
+                        <h4 class="text-primary-emphasis">
+                            SQL &amp; Databases
+                        </h4>
+
+                        <p class="text-secondary">
+                            Database Management
+                        </p>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Databases
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Skill 6 -->
+
+                <div class="col-12 col-sm-6 col-md-4">
+
+                    <div class="bg-white border border-primary-subtle rounded-3 shadow-sm p-4 text-center h-100">
+
+                        <h4 class="text-primary-emphasis">
+                            Networking
+                        </h4>
+
+                        <p class="text-secondary">
+                            Networking and Security
+                        </p>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            IT Infrastructure
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. Projects Section -->
+
+    <section id="projects" class="container py-5">
+
+        <h2 class="text-center fw-bold text-primary-emphasis">
+            My Projects
+        </h2>
+
+        <p class="text-center text-secondary mb-4">
+            Turning knowledge into practical solutions
+        </p>
+
+        <div class="row g-4">
+
+            <!-- Project 1 -->
+
+            <div class="col-md-4">
+
+                <div class="card shadow rounded-3 h-100">
+
+                    <img src="https://placehold.co/600x350/031633/ffc107?text=Web+Development" class="card-img-top"
+                        alt="Web development project">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title text-primary-emphasis">
+                            Web Development
+                        </h4>
+
+                        <p class="card-text">
+                            A responsive website created using
+                            HTML, CSS and Bootstrap.
+                        </p>
+
+                        <span class="badge bg-primary-subtle text-primary-emphasis">
+                            HTML
+                        </span>
+
+                        <span class="badge bg-primary-subtle text-primary-emphasis">
+                            CSS
+                        </span>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Bootstrap
+                        </span>
+
+                    </div>
+
+                    <div class="card-footer bg-white border-0">
+
+                        <a href="https://github.com/" class="btn btn-outline-primary w-100">
+                            View Project
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 2 -->
+
+            <div class="col-md-4">
+
+                <div class="card shadow rounded-3 h-100">
+
+                    <img src="https://placehold.co/600x350/cfe2ff/052c65?text=Java+Application" class="card-img-top"
+                        alt="Java application project">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title text-primary-emphasis">
+                            Java Application
+                        </h4>
+
+                        <p class="card-text">
+                            A student management system developed
+                            using Java and Spring Boot.
+                        </p>
+
+                        <span class="badge bg-primary-subtle text-primary-emphasis">
+                            Java
+                        </span>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            Spring Boot
+                        </span>
+
+                    </div>
+
+                    <div class="card-footer bg-white border-0">
+
+                        <a href="https://github.com/" class="btn btn-outline-primary w-100">
+                            View Project
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 3 -->
+
+            <div class="col-md-4">
+
+                <div class="card shadow rounded-3 h-100">
+
+                    <img src="https://placehold.co/600x350/fff3cd/664d03?text=Database+Project" class="card-img-top"
+                        alt="Database project">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title text-primary-emphasis">
+                            Database Project
+                        </h4>
+
+                        <p class="card-text">
+                            A relational database designed to
+                            store and manage information.
+                        </p>
+
+                        <span class="badge bg-primary-subtle text-primary-emphasis">
+                            SQL
+                        </span>
+
+                        <span class="badge bg-warning-subtle text-warning-emphasis">
+                            MySQL
+                        </span>
+
+                    </div>
+
+                    <div class="card-footer bg-white border-0">
+
+                        <a href="https://github.com/" class="btn btn-outline-primary w-100">
+                            View Project
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 6. Contact Section -->
+
+    <section id="contact" class="bg-primary-subtle text-white text-center py-5" data-bs-theme="dark">
+
+        <div class="container">
+
+            <h2 class="display-5 fw-bold text-warning">
+                Let's Connect!
+            </h2>
+
+            <p class="lead">
+                Great things start with a conversation.
+            </p>
+
+            <p>
+                I am always interested in learning, collaborating
+                and exploring new opportunities.
+            </p>
+
+            <a href="https://www.linkedin.com/" class="btn btn-warning btn-lg m-2">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/" class="btn btn-outline-warning btn-lg m-2">
+                GitHub
+            </a>
+
+            <a href="mailto:yourname@example.com" class="btn btn-outline-warning btn-lg m-2">
+                Email Me
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- 7. Footer -->
+
+    <footer class="bg-warning-subtle text-warning-emphasis text-center p-4">
+
+        <p class="fw-bold mb-1">
+            Education | Engineering | Technology
+        </p>
+
+        <p class="mb-0">
+            &copy; 2026 My ePortfolio
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
